@@ -6,8 +6,30 @@ const props = defineProps({
         type: String,
         default: ''
     },
-    color: String,
-    size: String,
+    color: {
+        type: String,
+        validator(value, props) {
+            return [
+                'dark',
+                'link',
+                'primary',
+                'info',
+                'success',
+                'warning',
+                'danger',
+            ].includes(value)
+        }
+    },
+    size: {
+        type: String,
+        validator(value, props) {
+            return [
+                'small',
+                'medium',
+                'large',
+            ].includes(value)
+        }
+    },
     title: String,
     closable: Boolean,
 });
