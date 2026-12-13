@@ -7,6 +7,7 @@ import Buttons from './pages/Buttons.vue';
 import Messages from './pages/Messages.vue';
 import ChuckNorris from './pages/ChuckNorris.vue';
 import RickAndMorty from './pages/RickAndMorty.vue';
+import Weather from './pages/Weather.vue';
 
 const routes = [
     { path: '/', component: Todo, name: 'Todo' },
@@ -15,6 +16,7 @@ const routes = [
     { path: '/messages', component: Messages, name: 'Messages'},
     { path: '/chuck', component: ChuckNorris, name: 'Chuck Norris'},
     { path: '/rickandmorty', component: RickAndMorty, name: 'Rick And Morty'},
+    { path: '/weather', component: Weather, name: 'Ilm'},
 ];
 
 const router = createRouter({
